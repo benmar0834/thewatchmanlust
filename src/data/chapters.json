@@ -1,0 +1,337 @@
+[
+ {
+  "id": "ch01",
+  "file": "nathalie scene 01.txt",
+  "scenes": [
+   {
+    "id": "s01",
+    "title": "CONTROL ROOM",
+    "ops": [
+     {
+      "t": "bg",
+      "bg": "control_room_night"
+     },
+     {
+      "t": "sfx",
+      "note": "Low ambient hum of fluorescent lights. Faint distant city traffic."
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n001"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n002"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n003"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n004"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n005"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n006"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n007"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n008"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n009"
+     },
+     {
+      "t": "bg",
+      "bg": "cam_nathalie_lobby"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n010",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n011",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n012",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n013",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n014",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n015",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n016",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n017",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n018",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n019",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n020",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n021",
+      "stage": true
+     },
+     {
+      "t": "bg",
+      "bg": "cam_nathalie_boyfriend_greet"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n022",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n023",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n024",
+      "stage": true
+     },
+     {
+      "t": "bg",
+      "bg": "cam_nathalie_boyfriend_kiss",
+      "zoom": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n025",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n026",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n027",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n028",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n029",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s01.n030",
+      "stage": true
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "title": "BUILDING LOBBY – EVENING",
+    "ops": [
+     {
+      "t": "bg",
+      "bg": "lobby"
+     },
+     {
+      "t": "sfx",
+      "note": "Glass entrance doors sliding open, followed by light footsteps on marble."
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n001",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n002",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n003",
+      "stage": true
+     },
+     {
+      "t": "sprite",
+      "who": "nathalie",
+      "pose": "hi"
+     },
+     {
+      "t": "sprite",
+      "who": "watchman",
+      "pose": "polite"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d004",
+      "who": "nathalie"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d005",
+      "who": "watchman"
+     },
+     {
+      "t": "sprite",
+      "who": "nathalie",
+      "pose": "base"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d006",
+      "who": "nathalie"
+     },
+     {
+      "t": "mono",
+      "key": "ch01.s02.m007",
+      "who": "watchman"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d008",
+      "who": "watchman"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d009",
+      "who": "nathalie"
+     },
+     {
+      "t": "sprite",
+      "who": "watchman",
+      "pose": "ashamed"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d010",
+      "who": "watchman"
+     },
+     {
+      "t": "sprite",
+      "who": "nathalie",
+      "pose": "tease"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d011",
+      "who": "nathalie"
+     },
+     {
+      "t": "mono",
+      "key": "ch01.s02.m012",
+      "who": "watchman"
+     },
+     {
+      "t": "sprite",
+      "who": "watchman",
+      "pose": "polite"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d013",
+      "who": "watchman"
+     },
+     {
+      "t": "sprite",
+      "who": "nathalie",
+      "pose": "hi"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d014",
+      "who": "nathalie"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d015",
+      "who": "watchman"
+     },
+     {
+      "t": "say",
+      "key": "ch01.s02.d016",
+      "who": "nathalie"
+     },
+     {
+      "t": "exit",
+      "who": "nathalie",
+      "dir": "right"
+     },
+     {
+      "t": "sfx",
+      "note": "Elevator chime in the distance, doors closing."
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n017",
+      "stage": true
+     },
+     {
+      "t": "sprite",
+      "who": "watchman",
+      "pose": "evillook"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n018",
+      "stage": true
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n019"
+     },
+     {
+      "t": "narr",
+      "key": "ch01.s02.n020"
+     }
+    ]
+   }
+  ]
+ }
+]
