@@ -36,7 +36,7 @@
     "productName": "The Watchman's Lust",
     "files": ["dist/**/*", "electron/**/*", "package.json"],
     "directories": { "output": "release" },
-    "win": { "target": "nsis" },
+    "win": { "target": "nsis", "signAndEditExecutable": false },
     "mac": { "target": "dmg" },
     "linux": { "target": "AppImage" }
   }
